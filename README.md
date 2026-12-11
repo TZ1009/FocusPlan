@@ -11,9 +11,13 @@ Features
 
 Technology Stack
 
-* Java
+* Java 8
 * Android SDK
 * Gradle
+* Room Database
+* AndroidX RecyclerView
+* Material Components
+* MPAndroidChart
 
 Project Objectives
 
