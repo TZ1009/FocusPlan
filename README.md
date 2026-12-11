@@ -1,30 +1,46 @@
-FocusPlan
 
-FocusPlan is a Java-based Android productivity application designed to help users organise daily activities, manage tasks and improve time management through structured focus sessions.
+# FocusPlan
 
-Features
+FocusPlan is a Java-based Android productivity application that combines task management, deadline tracking, and task-based Pomodoro sessions.
 
-* Daily planning and calendar integration
-* To-do list and task management
-* Pomodoro-based focus sessions
-* Progress tracking
+## Features
 
-Technology Stack
+- Task creation and deletion
+- Task deadlines and category labels
+- Task completion status management
+- Filtering by month and category
+- Local data persistence using Room
+- Task completion visualisation using pie charts
+- Task-based 25-minute Pomodoro timer with pause and reset controls
 
-* Java 8
-* Android SDK
-* Gradle
-* Room Database
-* AndroidX RecyclerView
-* Material Components
-* MPAndroidChart
+## Technology Stack
 
-Project Objectives
+- Java 8
+- Android SDK
+- Gradle
+- Room Database
+- AndroidX RecyclerView
+- Material Components
+- MPAndroidChart
 
-* Explore practical Android application development.
-* Integrate scheduling, task management and productivity features into a single application.
-* Develop experience in application architecture, data management and user interface design.
+## Project Objectives
 
-Getting Started
+- Explore practical Android application development.
+- Integrate task management and productivity features into a single application.
+- Develop experience in local data persistence, application logic, and user interface design.
 
-Clone this repository and open the project in Android Studio. Sync the Gradle configuration and build the application using a compatible Android SDK and emulator or physical device.
+## Project Status
+
+This project is an Android application prototype developed to explore mobile application development and productivity tools.
+
+Further improvements are planned in the following areas:
+
+- Build configuration and compatibility
+- Code structure and maintainability
+- Automated testing
+- Database migration and data protection
+- User interface and user experience
+
+## Author
+
+[TZ1009](https://github.com/TZ1009)
