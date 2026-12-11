@@ -1,1 +1,26 @@
-The app aims to provide an integrated solution for time management by syncing with system calendars and supporting task-based focus sessions. It allows users to plan their daily activities, track progress, and maintain focus through structured Pomodoro cycles.
+FocusPlan
+
+FocusPlan is a Java-based Android productivity application designed to help users organise daily activities, manage tasks and improve time management through structured focus sessions.
+
+Features
+
+* Daily planning and calendar integration
+* To-do list and task management
+* Pomodoro-based focus sessions
+* Progress tracking
+
+Technology Stack
+
+* Java
+* Android SDK
+* Gradle
+
+Project Objectives
+
+* Explore practical Android application development.
+* Integrate scheduling, task management and productivity features into a single application.
+* Develop experience in application architecture, data management and user interface design.
+
+Getting Started
+
+Clone this repository and open the project in Android Studio. Sync the Gradle configuration and build the application using a compatible Android SDK and emulator or physical device.
